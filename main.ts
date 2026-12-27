@@ -19,4 +19,5 @@ function swapPairs(line: string): string {
 const swappedLines = text.split("\n").map(swapPairs);
 
 const outputName = fileName.replace(/\.in$/, ".out");
-writeFileSync(outputDirectory + "/" + outputName, swappedLines.join("\n"));
+const outputPath = `${outputDirectory}/${outputName}`;
+writeFileSync(outputPath, swappedLines.join("\n"));
